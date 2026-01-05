@@ -403,11 +403,11 @@ def mysql_connect_from_env():
     Uses env vars:
       MYSQL_HOST, MYSQL_PORT, MYSQL_USER, MYSQL_PASSWORD, MYSQL_DATABASE
     """
-    host = os.getenv("MYSQL_HOST", "127.0.0.1")
-    port = int(os.getenv("MYSQL_PORT", "3306"))
-    user = os.getenv("MYSQL_USER", "root")
-    password = os.getenv("MYSQL_PASSWORD", "NewPassword")
-    database = os.getenv("MYSQL_DATABASE", "otrio")
+    host = os.getenv("MYSQL_HOST", "")
+    port = int(os.getenv("MYSQL_PORT", ""))
+    user = os.getenv("MYSQL_USER", "")
+    password = os.getenv("MYSQL_PASSWORD", "")
+    database = os.getenv("MYSQL_DATABASE", "")
 
     return mysql.connector.connect(
         host=host,

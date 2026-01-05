@@ -437,10 +437,10 @@ def mcts_search(
 # ============================================================
 
 def neo4j_driver_from_env():
-    uri = os.getenv("NEO4J_URI", "neo4j://127.0.0.1:7687")
-    user = os.getenv("NEO4J_USER", "neo4j")
-    pwd = os.getenv("NEO4J_PASSWORD", "NewPassword")
-    db = os.getenv("NEO4J_DATABASE", "otriothreeplayer")
+    uri = os.getenv("NEO4J_URI", "")
+    user = os.getenv("NEO4J_USER", "")
+    pwd = os.getenv("NEO4J_PASSWORD", "")
+    db = os.getenv("NEO4J_DATABASE", "")
     driver = GraphDatabase.driver(uri, auth=(user, pwd))
     return driver, db
 
