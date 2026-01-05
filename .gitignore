@@ -1,0 +1,7 @@
+.venv
+.env
+/2player
+/3player
+/4player
+/inaccurate_patterns
+commands.txt
